@@ -1,0 +1,9 @@
+RealifeNametag
+Copyright (c) 2026 Pi_Terminal. Alle Rechte vorbehalten.
+
+Enthaltene Komponenten Dritter:
+- Schrift Monocraft von Idrees Hassan, SIL Open Font License 1.1 (siehe LICENSE_Monocraft.txt)
+- Virtuelle-Kamera-Treiber "Unity Capture" von Bernhard Schelling, MIT-Lizenz (siehe treiber\LICENSE_UnityCapture.txt)
+- MediaPipe, OpenCV: Apache License 2.0
+- NumPy: BSD, Pillow: HPND (MIT-CMU)
+- pyvirtualcam: GNU GPL v2
